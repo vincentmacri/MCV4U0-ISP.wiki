@@ -1,6 +1,8 @@
 # Overview
 ## API Location
 Make requests at to the API at `/api`.
+
+An example request looks like: `/api?f=x&n=10&handed=center&lower=0&upper=10&sum=true&pos=red&neg=blue`
 ## Errors
 Invalid input will cause the back end to return a `400` error code.
 
