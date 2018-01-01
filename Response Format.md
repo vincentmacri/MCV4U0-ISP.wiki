@@ -3,6 +3,15 @@ This page details the response format from the API, which is JSON.
 
 # Format
 
+## Function
+Returned with the key `function`.
+
+The value is formatted as a LaTeX string.
+
+This is the function that was processed by the back end.
+This may differ slightly from what was entered, as SymPy will combine like terms.
+As such, this should be displayed to the user as part of the output.
+
 ## Indefinite integral
 Returned with the key `integral`.
 
