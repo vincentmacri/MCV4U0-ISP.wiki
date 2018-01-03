@@ -31,11 +31,7 @@ Only valid for `/integrate` requests.
 ## Steps
 Return with the key `steps`.
 
-This portion of the API is still under development and is thus subject to change.
-
-Currently, this is returned as a list of tuples, each of which is of the form `(rule name, rule text)`.
-
-More documentation for this will be added as it is implemented.
+For a description of the steps, see the [steps](steps) page.
 
 Only valid for `/integrate` requests.
 
