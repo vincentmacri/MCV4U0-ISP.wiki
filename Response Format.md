@@ -12,21 +12,21 @@ This is the function that was processed by the back end.
 This may differ slightly from what was entered, as SymPy will combine like terms.
 As such, this should be displayed to the user as part of the output.
 
+Only valid for `/integrate` requests.
+
 ## Indefinite integral
 Returned with the key `integral`.
 
 The value is formatted as a LaTeX string.
+
+Only valid for `/integrate` requests.
 
 ## Sum
 Returned with the key `sum`.
 
 The value is formatted as a LaTeX string.
 
-## Graph
-Returned with the key `graph`.
-
-The value is a string containing the code for an SVG of the graph.
-The string contains the necessary HTML tags, so this value can be directly inserted into the page's HTML.
+Only valid for `/integrate` requests.
 
 ## Steps
 Return with the key `steps`.
@@ -36,3 +36,21 @@ This portion of the API is still under development and is thus subject to change
 Currently, this is returned as a list of tuples, each of which is of the form `(rule name, rule text)`.
 
 More documentation for this will be added as it is implemented.
+
+Only valid for `/integrate` requests.
+
+## Graph
+Returned with the key `graph`.
+
+The value is a string containing the code for an SVG of the graph.
+The string contains the necessary HTML tags, so this value can be directly inserted into the page's HTML.
+
+Only valid for `/graph` requests.
+
+## Note
+Returned with the key `note`.
+
+The value is a string of arbitrary text do be displayed alongside the graph.
+This contains information such as any substitutions that were made to aid in graphing.
+
+Only valid for `/graph` requests.

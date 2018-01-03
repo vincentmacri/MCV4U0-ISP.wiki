@@ -44,6 +44,8 @@ The number of samples to take for the Riemann sum.
 ### Status
 Implemented.
 
+Only valid for `/graph` requests.
+
 ## Handedness
 ### API option name
 The API references this option as `handed`.
@@ -55,6 +57,8 @@ Casing does not matter as the back end converts this to lower case.
 What kind of Riemann sum to perform.
 ### Status
 Implemented.
+
+Only valid for `/graph` requests.
 
 ## Lower interval
 ### API option name
@@ -92,6 +96,8 @@ Whether or not to plot a running sum of the function.
 ### Status
 Implemented.
 
+Only valid for `/graph` requests.
+
 ## Positive colour
 ### API option name
 The API references this option as `pos`.
@@ -102,6 +108,8 @@ The positive colour to use in the graph.
 ### Status
 Not implemented.
 
+Only valid for `/graph` requests.
+
 ## Negative colour
 ### API option name
 The API references this option as `neg`.
@@ -111,3 +119,5 @@ A colour.
 The negative colour to use in the graph.
 ### Status
 Not implemented.
+
+Only valid for `/graph` requests.
