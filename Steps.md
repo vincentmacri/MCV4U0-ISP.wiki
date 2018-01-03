@@ -6,7 +6,7 @@ Each step is represented as a tuple containing another tuple and a list of subst
 
 Steps take the following format:
 
-``( ("rule name", "rule text"), [list of substeps])``
+``( ("rule name", "rule text"), [list of substeps] )``
 
 The rule name is simply the name of the rule. The front end should use this to display the steps deriving the rule, since that is static and never changes.
 
