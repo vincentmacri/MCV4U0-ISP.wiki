@@ -106,7 +106,7 @@ A colour.
 ### Option description
 The positive colour to use in the graph.
 ### Status
-Not implemented.
+Implemented.
 
 Only valid for `/graph` requests.
 
@@ -118,6 +118,6 @@ A colour.
 ### Option description
 The negative colour to use in the graph.
 ### Status
-Not implemented.
+Implemented.
 
 Only valid for `/graph` requests.
