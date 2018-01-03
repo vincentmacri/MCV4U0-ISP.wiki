@@ -28,9 +28,11 @@ The value is formatted as a LaTeX string.
 
 This is returned for both `/graph` and `/integrate` requests.
 
-For `/graph` requests, this is the value of the Riemann sum as shown on the graph. The value is formatted as mixed text and a LaTeX string (`Riemann sum: \(value\)`).
+For `/graph` requests, this is the value of the Riemann sum as shown on the graph.
 
-For `/integrate` requests, this is the value of the definite integral. The value is formatted as a LaTeX string.
+For `/integrate` requests, this is the value of the definite integral.
+
+For both request types, the value is formatted as a LaTeX string containing the value.
 
 ## Steps
 Return with the key `steps`.
