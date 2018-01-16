@@ -8,8 +8,8 @@ Steps take the following format:
 
 ``
 {
-	"rule name": "name",
-	"rule text": "text",
+	"name": "rule name",
+	"text": "rule text",
 	"substeps": [list of substeps in same format]
 }
 ``
