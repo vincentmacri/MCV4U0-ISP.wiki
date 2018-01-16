@@ -24,13 +24,11 @@ Only valid for `/integrate` requests.
 ## Sum
 Returned with the key `sum`.
 
-The value is formatted as a LaTeX string.
-
 This is returned for both `/graph` and `/integrate` requests.
 
-For `/graph` requests, this is the value of the Riemann sum as shown on the graph.
+For `/graph` requests, this is the value of the Riemann sum as shown on the graph. It is a number.
 
-For `/integrate` requests, this is the value of the definite integral.
+For `/integrate` requests, this is the value of the definite integral. It is a LaTeX string.
 
 For both request types, the value is formatted as a LaTeX string containing the value.
 
