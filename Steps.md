@@ -2,13 +2,19 @@
 
 The integrate API returns steps as a list of steps.
 
-Each step is represented as a tuple containing another tuple and a list of substeps. Substeps are of the same format as steps.
+Each step is represented as a dictionary.
 
 Steps take the following format:
 
-``( ("rule name", "rule text"), [list of substeps] )``
+``
+{
+	"rule name": "name",
+	"rule text": "text",
+	"substeps": [list of substeps in same format]
+}
+``
 
-The rule name is simply the name of the rule. The front end should use this to display the steps deriving the rule, since that is static and never changes.
+The rule name is simply the name of the rule. The front end should use this to display the steps for deriving the rule, since that is static and never changes.
 
 The rule text is the application of the rule specific to the given function, and is the text that should be displayed for the step.
 
