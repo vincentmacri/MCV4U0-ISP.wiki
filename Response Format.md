@@ -28,10 +28,15 @@ Only valid for `/graph` requests.
 
 This is the value of the definite integral. It is a LaTeX string.
 
-## Definite Integral
+## Definite integral
 Returned with the key `definiteIntegral`.
 
 This is the value of the definite integral. It is a LaTeX string.
+
+## Approximate definite integral
+Returned with the key `approxDefiniteIntegral`.
+
+This is the approximate value of the definite integral. It is a LaTeX string.
 
 ## Steps
 Return with the key `steps`.
